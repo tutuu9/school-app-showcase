@@ -51,18 +51,16 @@ The goal of the application is to improve communication between students and pro
 
 ### Chat
 
-![Chat](<img width="533" height="939" alt="изображение" src="https://github.com/user-attachments/assets/c15b328a-de07-4310-bf5f-48990098dce3" />
+![Chat](https://github.com/tutuu9/school-app-showcase/blob/main/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-31%20191909.png
 )
 
 ### Admin Panel
 
-![Admin](<img width="563" height="923" alt="изображение" src="https://github.com/user-attachments/assets/7b2bfc7d-05e4-4047-a6c6-3ab0d956db5c" />
-)
+![Admin](https://github.com/tutuu9/school-app-showcase/blob/main/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-31%20191956.png)
 
 ### News
 
-![News](<img width="503" height="923" alt="изображение" src="https://github.com/user-attachments/assets/3650298c-dec3-45db-bae3-25db88094924" />
-)
+![News](https://github.com/tutuu9/school-app-showcase/blob/main/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-03-31%20191920.png)
 
 ---
 
